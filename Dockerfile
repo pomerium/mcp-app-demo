@@ -1,5 +1,5 @@
 # using slim instead of alpine for better compatibility with optional dependencies
-FROM node:lts-slim
+FROM node:26.15.1-slim
 
 ENV NODE_OPTIONS="--max-old-space-size=4096"
 
